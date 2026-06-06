@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A premium, highly interactive personal portfolio showcasing developer achievements, certifications, and career details. Built with vanilla HTML, CSS, and JS.">
+    <title>Professional Developer Portfolio</title>
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Header -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-dot"></span>
+                <span>Portfolio</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- About/Hero Section -->
+        <section id="about" class="hero">
+            <div class="hero-content">
+                <span class="hero-tagline">WELCOME TO MY DIGITAL SPACE</span>
+                <h1 class="hero-title profile-name">Developer Name</h1>
+                <h2 class="hero-subtitle profile-title">Full Stack Engineer</h2>
+                <p id="hero-bio" class="hero-desc">
+                    Brief professional bio details introducing capabilities, stack focus, and passion project areas.
+                </p>
+                <div class="hero-actions">
+                    <a href="#achievements" class="btn-primary">View Achievements</a>
+                    <a id="resume-btn" href="#" target="_blank" class="btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        Get Resume
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a id="email-link" href="#" class="social-icon" aria-label="Email Address">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                    <a id="github-link" href="#" target="_blank" class="social-icon" aria-label="GitHub Profile">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a id="linkedin-link" href="#" target="_blank" class="social-icon" aria-label="LinkedIn Profile">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a id="twitter-link" href="#" target="_blank" class="social-icon" aria-label="Twitter Profile">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-wrapper">
+                    <img id="avatar-img" src="" alt="Developer Portrait" class="avatar-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements">
+            <div class="section-header">
+                <span class="section-tag">Key Milestones</span>
+                <h2 class="section-title">My Achievements</h2>
+            </div>
+            <div id="achievements-grid" class="achievements-grid">
+                <!-- Dynamically Rendered -->
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications">
+            <div class="section-header">
+                <span class="section-tag">Endorsements</span>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+            <div id="certifications-grid" class="certifications-grid">
+                <!-- Dynamically Rendered -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 <span class="profile-name">Developer Name</span>. Built with Vanilla Web Technologies.</p>
+    </footer>
+
+    <!-- Management Modal Overlay -->
+    <div id="manage-modal" class="modal-overlay">
+        <div class="modal-container glass">
+            
+            <div class="modal-header">
+                <h2 class="modal-title">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+                    Portfolio Manager Dashboard
+                </h2>
+                <button id="close-manage-btn" class="btn-close" aria-label="Close dashboard">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                
+                <!-- Dashboard Sidebar Tabs -->
+                <aside class="modal-sidebar">
+                    <button class="tab-btn active" data-tab="tab-profile">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        Edit Profile
+                    </button>
+                    <button class="tab-btn" data-tab="tab-achievements">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                        Achievements
+                    </button>
+                    <button class="tab-btn" data-tab="tab-certifications">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="4"></line><line x1="8" y1="2" x2="8" y2="4"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        Certifications
+                    </button>
+                    <button class="tab-btn" data-tab="tab-backup">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                        Import & Export
+                    </button>
+                </aside>
+
+                <!-- Dashboard Content Area -->
+                <div class="modal-content-area">
+                    
+                    <!-- TAB 1: EDIT PROFILE -->
+                    <div id="tab-profile" class="tab-content active">
+                        <form id="profile-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="edit-name">Display Name</label>
+                                    <input type="text" id="edit-name" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="edit-title">Professional Title</label>
+                                    <input type="text" id="edit-title" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-bio">Professional Bio</label>
+                                <textarea id="edit-bio" class="form-control" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-avatar">Avatar / Profile Image URL</label>
+                                <input type="url" id="edit-avatar" class="form-control" placeholder="https://images.unsplash.com/...">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="edit-email">Contact Email</label>
+                                    <input type="email" id="edit-email" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="edit-resume">Resume URL (Optional)</label>
+                                    <input type="text" id="edit-resume" class="form-control" placeholder="Link to document or file path">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="edit-github">GitHub Profile Link</label>
+                                    <input type="url" id="edit-github" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <label for="edit-linkedin">LinkedIn Profile Link</label>
+                                    <input type="url" id="edit-linkedin" class="form-control">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-twitter">Twitter / X Profile Link</label>
+                                <input type="url" id="edit-twitter" class="form-control">
+                            </div>
+                            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Save Profile Info</button>
+                        </form>
+                    </div>
+
+                    <!-- TAB 2: MANAGE ACHIEVEMENTS -->
+                    <div id="tab-achievements" class="tab-content">
+                        <form id="achievement-form">
+                            <h3 style="margin-bottom: 16px;">Add New Achievement</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="ach-title-input">Achievement Title</label>
+                                    <input type="text" id="ach-title-input" class="form-control" required placeholder="e.g. Winner of NASA Hackathon">
+                                </div>
+                                <div class="form-group">
+                                    <label for="ach-cat-input">Category / Tag</label>
+                                    <input type="text" id="ach-cat-input" class="form-control" required placeholder="e.g. Award, Innovation, Tech">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="ach-date-input">Date Completed</label>
+                                <input type="text" id="ach-date-input" class="form-control" required placeholder="e.g. October 2025">
+                            </div>
+                            <div class="form-group">
+                                <label for="ach-desc-input">Short Description</label>
+                                <textarea id="ach-desc-input" class="form-control" required placeholder="Outline what was built or achieved..."></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Add Achievement</button>
+                        </form>
+
+                        <div class="manage-list" id="manage-achievements-list">
+                            <!-- Achievements CRUD list renders here -->
+                        </div>
+                    </div>
+
+                    <!-- TAB 3: MANAGE CERTIFICATIONS -->
+                    <div id="tab-certifications" class="tab-content">
+                        <form id="certification-form">
+                            <h3 style="margin-bottom: 16px;">Add New Certification</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cert-name-input">Certification Name</label>
+                                    <input type="text" id="cert-name-input" class="form-control" required placeholder="e.g. AWS Solutions Architect">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cert-issuer-input">Issuing Organization</label>
+                                    <input type="text" id="cert-issuer-input" class="form-control" required placeholder="e.g. Amazon Web Services">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cert-date-input">Issue Date</label>
+                                    <input type="text" id="cert-date-input" class="form-control" required placeholder="e.g. November 2025">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cert-id-input">Credential ID (Optional)</label>
+                                    <input type="text" id="cert-id-input" class="form-control" placeholder="e.g. AWS-12345">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cert-url-input">Verification / Credential URL (Optional)</label>
+                                <input type="url" id="cert-url-input" class="form-control" placeholder="https://...">
+                            </div>
+                            <div class="form-group">
+                                <label for="cert-image-input">Certificate Image URL / Path (Optional)</label>
+                                <input type="text" id="cert-image-input" class="form-control" placeholder="e.g. certs/my-certificate.png">
+                            </div>
+                            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Add Certification</button>
+                        </form>
+
+                        <div class="manage-list" id="manage-certifications-list">
+                            <!-- Certifications CRUD list renders here -->
+                        </div>
+                    </div>
+
+                    <!-- TAB 4: IMPORT / EXPORT BACKUPS -->
+                    <div id="tab-backup" class="tab-content">
+                        <div class="info-box">
+                            Keep your portfolio data safe! Since all data is stored fully in your local browser storage (localStorage), clearing your browser cache might erase your updates. Use these tools to download backups and import them when needed.
+                        </div>
+                        <h3>Export Data</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 0.95rem;">
+                            Download your entire profile, achievements, and certifications as a single portable JSON file.
+                        </p>
+                        <button id="export-backup-btn" class="btn-primary" style="margin-bottom: 30px;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            Export Backup JSON
+                        </button>
+
+                        <h3 style="border-top: 1px solid var(--border-color); padding-top: 30px;">Import Data</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 0.95rem;">
+                            Load a previously exported portfolio backup JSON file. <strong>Warning:</strong> This will replace all current contents.
+                        </p>
+                        <div class="file-input-wrapper">
+                            <button class="btn-secondary">Choose Backup File</button>
+                            <input type="file" id="import-file-input" accept=".json">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    
+    <!-- Certificate Viewer Lightbox Modal -->
+    <div id="cert-viewer-modal" class="modal-overlay lightbox">
+        <div class="lightbox-container glass">
+            <button id="close-lightbox-btn" class="btn-close" aria-label="Close certificate viewer">&times;</button>
+            <div class="lightbox-content">
+                <img id="lightbox-img" src="" alt="Certificate Preview">
+                <div class="lightbox-caption">
+                    <h3 id="lightbox-title">Certificate Title</h3>
+                    <p id="lightbox-subtitle">Issuing Organization</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Entrypoint -->
+    <script src="app.js"></script>
+</body>
+</html>
